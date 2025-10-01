@@ -1,3 +1,5 @@
+package introducao
+
 fun main() {
     val nome = "André";
     println("Olá, meu nome é $nome");
@@ -38,7 +40,7 @@ fun saudacao(nome: String, idade: Int){
 }
 
 fun saudarLegal(destinatario: String, remetente: String, saudacao: String){
-    println("função 2:\n$saudacao \nDe: $remetente\nPara: $destinatario")
+    println("função 2:\n$saudacao \nDe: $remetente\nPara: $destinatario");
 }
 
 fun somar(a: Int, b: Int): Int {
